@@ -6,6 +6,8 @@
   const btn = document.querySelector('.nav__burger');
   if (!menu || !btn) return;
 
+  const english = document.documentElement.lang === 'en';
+
   const ICON_WAIT = 180;  // сначала крестик возвращается в бургер, потом закрывается экран
   const CLOSE_MS = 880;   // длительность сворачивания круга
   let timer, darkTimer;
@@ -24,7 +26,7 @@
     document.body.classList.add('menu-open', 'menu-dark');
     btn.classList.add('is-active', 'was-active');
     btn.setAttribute('aria-expanded', 'true');
-    btn.setAttribute('aria-label', 'Закрыть меню');
+    btn.setAttribute('aria-label', english ? 'Close menu' : 'Закрыть меню');
     requestAnimationFrame(() => menu.classList.add('is-open'));
     setTimeout(() => menu.focus({ preventScroll: true }), 80);
   };
@@ -33,7 +35,7 @@
     if (!menu.classList.contains('is-open')) return;
     btn.classList.remove('is-active');
     btn.setAttribute('aria-expanded', 'false');
-    btn.setAttribute('aria-label', 'Открыть меню');
+    btn.setAttribute('aria-label', english ? 'Open menu' : 'Открыть меню');
     timer = setTimeout(() => {
       menu.classList.add('is-closing');
       menu.classList.remove('is-open');

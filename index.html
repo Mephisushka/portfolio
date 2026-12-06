@@ -23,6 +23,8 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Rubik:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
+  <link rel="alternate" hreflang="ru" href="https://mephisushka.github.io/portfolio/index.html">
+  <link rel="alternate" hreflang="en" href="https://mephisushka.github.io/portfolio/en/index.html">
 </head>
 <body class="theme-v2">
   <header class="nav">
@@ -34,17 +36,23 @@
       <div class="nav__links">
         <a href="mailto:a89168034675@gmail.com">Email<img class="nav__icon" src="assets/img/icon-mail.svg" width="24" height="24" alt=""></a>
         <a href="https://t.me/Mephiss_S" target="_blank" rel="noopener">Telegram<img class="nav__icon" src="assets/img/icon-arrow-up-right.svg" width="24" height="24" alt=""></a>
-        <a href="https://max.ru/u/f9LHodD0cOJ-IGME94dxVK6SkEU_ODadmDoRHAh8buhZZ9mriXe9u9oREU0" target="_blank" rel="noopener">MAX<img class="nav__icon" src="assets/img/icon-arrow-up-right.svg" width="24" height="24" alt=""></a>
+        <a href="https://www.linkedin.com/in/anastasiia-garashchenko" target="_blank" rel="noopener">LinkedIn<img class="nav__icon" src="assets/img/icon-arrow-up-right.svg" width="24" height="24" alt=""></a>
       </div>
-      <a class="nav__cv" href="assets/cv.pdf" download="Резюме — Senior Product Designer.pdf">CV<img class="nav__icon" src="assets/img/download.svg" width="24" height="24" alt=""></a>
-      <button class="nav__burger" type="button" aria-label="Открыть меню" aria-expanded="false" aria-controls="mmenu">
-        <!-- иконка из sources/ui-menu-bars-3-h-24-Regular.svg: каждая линия — отдельный путь, чтобы превращать бургер в крестик -->
-        <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-          <path class="burger__top" d="M3.75 4.25C3.33579 4.25 3 4.58579 3 5C3 5.41421 3.33579 5.75 3.75 5.75H20.25C20.6642 5.75 21 5.41421 21 5C21 4.58579 20.6642 4.25 20.25 4.25H3.75Z"/>
-          <path class="burger__mid" d="M3 12C3 11.5858 3.33579 11.25 3.75 11.25H20.25C20.6642 11.25 21 11.5858 21 12C21 12.4142 20.6642 12.75 20.25 12.75H3.75C3.33579 12.75 3 12.4142 3 12Z"/>
-          <path class="burger__bot" d="M3 19C3 18.5858 3.33579 18.25 3.75 18.25H20.25C20.6642 18.25 21 18.5858 21 19C21 19.4142 20.6642 19.75 20.25 19.75H3.75C3.33579 19.75 3 19.4142 3 19Z"/>
-        </svg>
-      </button>
+      <div class="nav__actions">
+        <a class="nav__cv" href="assets/cv.pdf" download="Резюме — Senior Product Designer.pdf">CV<img class="nav__icon" src="assets/img/download.svg" width="24" height="24" alt=""></a>
+        <div class="lang-switcher" role="group" aria-label="Язык" translate="no">
+          <span aria-current="page" lang="ru" aria-label="Русский">RU</span>
+          <a href="en/index.html" hreflang="en" lang="en" aria-label="English">EN</a>
+        </div>
+        <button class="nav__burger" type="button" aria-label="Открыть меню" aria-expanded="false" aria-controls="mmenu">
+          <!-- иконка из sources/ui-menu-bars-3-h-24-Regular.svg: каждая линия — отдельный путь, чтобы превращать бургер в крестик -->
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path class="burger__top" d="M3.75 4.25C3.33579 4.25 3 4.58579 3 5C3 5.41421 3.33579 5.75 3.75 5.75H20.25C20.6642 5.75 21 5.41421 21 5C21 4.58579 20.6642 4.25 20.25 4.25H3.75Z"/>
+            <path class="burger__mid" d="M3 12C3 11.5858 3.33579 11.25 3.75 11.25H20.25C20.6642 11.25 21 11.5858 21 12C21 12.4142 20.6642 12.75 20.25 12.75H3.75C3.33579 12.75 3 12.4142 3 12Z"/>
+            <path class="burger__bot" d="M3 19C3 18.5858 3.33579 18.25 3.75 18.25H20.25C20.6642 18.25 21 18.5858 21 19C21 19.4142 20.6642 19.75 20.25 19.75H3.75C3.33579 19.75 3 19.4142 3 19Z"/>
+          </svg>
+        </button>
+      </div>
     </nav>
   </header>
 
@@ -204,7 +212,7 @@
     <nav class="mmenu__nav" aria-label="Контакты">
       <ul class="mmenu__list">
         <li class="mmenu__item" style="--i: 0"><a href="mailto:a89168034675@gmail.com"><span class="mmenu__num" aria-hidden="true">01</span>Email</a></li>
-        <li class="mmenu__item" style="--i: 1"><a href="https://max.ru/u/f9LHodD0cOJ-IGME94dxVK6SkEU_ODadmDoRHAh8buhZZ9mriXe9u9oREU0" target="_blank" rel="noopener"><span class="mmenu__num" aria-hidden="true">02</span>MAX</a></li>
+        <li class="mmenu__item" style="--i: 1"><a href="https://www.linkedin.com/in/anastasiia-garashchenko" target="_blank" rel="noopener"><span class="mmenu__num" aria-hidden="true">02</span>LinkedIn</a></li>
         <li class="mmenu__item" style="--i: 2"><a href="https://t.me/Mephiss_S" target="_blank" rel="noopener"><span class="mmenu__num" aria-hidden="true">03</span>Telegram</a></li>
       </ul>
     </nav>
