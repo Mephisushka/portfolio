@@ -1326,7 +1326,7 @@ img, video { display: block; max-width: 100%; }
 .nav__actions {
   display: flex;
   align-items: center;
-  gap: 28px;
+  gap: 34px; /* 4px icon offset + 18px icon + 12px clearance */
 }
 
 .nav .lang-switcher {
